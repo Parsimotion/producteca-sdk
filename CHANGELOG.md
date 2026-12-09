@@ -1,3 +1,15 @@
+# [8.22.0](https://github.com/Parsimotion/producteca-sdk/compare/v8.21.1...v8.22.0) (2026-12-09)
+
+
+### Bug Fixes
+
+* replace front producteca api uri by internal uri ([e791296](https://github.com/Parsimotion/producteca-sdk/commit/e791296bece18531d0048afa575ba5ffc6f68401))
+
+
+### Features
+
+* **couriers:** add getLabelsUrl to build the labels url of a sales order ([764625a](https://github.com/Parsimotion/producteca-sdk/commit/764625a9d28a8f9956137101cd8cf6fb955ed354))
+
 ## [8.21.1](https://github.com/Parsimotion/producteca-sdk/compare/v8.21.0...v8.21.1) (2026-10-21)
 
 
